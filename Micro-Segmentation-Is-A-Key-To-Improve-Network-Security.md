@@ -12,7 +12,7 @@ When pondering the previously mentioned challenges with conventional system secu
 
 The security benefits NSX can accomplish enormously outperform the capacities of custom firewall innovation at the border—all due to the capacity of NSX to fulfill what is micro segmentation Also, since the firewall and separating power is inside the ESXi portion layer, it is to a great degree proficient, and activity streams and sifting can occur at close line speed. The “hairpinning” impact portrayed above is not any more fundamental.
 
-What is the what is micro segmentation that VMware NSX can accomplish? Basically, micro segmentation with regards to VMware NSX is its capacity to confine and section assets coherently and apply security arrangements to those portions. This can be down to an individual VM workload. What’s more, VMware NSX can incorporate with a regularly developing number of firewall and security apparatus sellers who stretch out the NSX highlight set to incorporate sifting as far as possible up to layer 7 (the application layer).
+[what is micro segmentation](https://www.fieldengineer.com/blogs/what-is-micro-segmentation/) that VMware NSX can accomplish? Basically, micro segmentation with regards to VMware NSX is its capacity to confine and section assets coherently and apply security arrangements to those portions. This can be down to an individual VM workload. What’s more, VMware NSX can incorporate with a regularly developing number of firewall and security apparatus sellers who stretch out the NSX highlight set to incorporate sifting as far as possible up to layer 7 (the application layer).
 
 Step by step instructions to design VMware NSX ^
 
