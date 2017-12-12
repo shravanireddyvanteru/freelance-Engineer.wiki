@@ -4,7 +4,7 @@ One important preferred standpoint of is that it arranges security direct into a
 
 Micro Segmentation: A Benefit of Virtualization
 
-Various server cultivate virtualization advancement venders, including Cisco, Nuage, and VMware, have been touting the benefits of micro segmentation as great position of framework virtualization (NV). VMware itself has been especially unique in affecting what is micro segmentation to some part of its NV promoting strategy.
+Various server cultivate virtualization advancement venders, including Cisco, Nuage, and VMware, have been touting the benefits of micro segmentation as great position of framework virtualization (NV). VMware itself has been especially unique in affecting [what is micro segmentation](https://www.fieldengineer.com/blogs/what-is-micro-segmentation/) to some part of its NV promoting strategy.
 
 VMware saw that its NSX virtualized orchestrate methodologies can apply security procedures to virtual machines, virtual frameworks, OSs, and other framework setups. It has even called micro segmentation a "killer use case" of its NSX organize. Cisco similarly points out that micro segmentation can be used to secure east-west movement in a server cultivate.
 
